@@ -11,6 +11,7 @@
   // bibliography: bibliography("../My Library.bib", style: "ieee"),
   figure-index: (enabled: true),
 )
+#set math.equation(numbering: none)
 
 
 #pagebreak()
